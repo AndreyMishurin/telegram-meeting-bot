@@ -1,0 +1,11 @@
+meetings:
+  - name: Weekly Sync
+    weekday: fri
+    time: "18:12"
+    url: https://alfabank.ktalk.ru/ytac8lahtv44
+    timezone: Europe/Moscow
+  - name: Demo
+    weekday: fri
+    time: "17:30"
+    url: https://t.me/+AnotherLink
+    timezone: Europe/Moscow

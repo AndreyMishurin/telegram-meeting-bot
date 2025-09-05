@@ -1,0 +1,11 @@
+meetings:
+  - name: Еженедельный синк
+    weekday: чт
+    time: "23:05"
+    url: https://alfabank.ktalk.ru/ytac8lahtv44
+    timezone: Europe/Moscow
+  - name: Демка
+    weekday: пт
+    time: "17:30"
+    url: https://t.me/+AnotherLink
+    timezone: Europe/Moscow
